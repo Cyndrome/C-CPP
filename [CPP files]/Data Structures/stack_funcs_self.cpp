@@ -11,7 +11,7 @@ bool isEmpty()
 bool isFull(int n)
 {
     return top == n-1;
-}
+} 
 
 void printStack(int stack[])
 {
@@ -96,7 +96,7 @@ int main()
             default:
                 break;
         }
-        cout << "\n\n";
+        cout << "\n";
     }while(choice != 0);
     return 0;
 }
